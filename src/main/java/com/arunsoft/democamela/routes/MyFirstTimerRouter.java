@@ -25,7 +25,7 @@ public class MyFirstTimerRouter extends RouteBuilder {
     }
 }
 
-@Component
+//@Component
 class GetCurrentTimeBean{
     public String getCurrentTime(){
         return "Time now is " + LocalDateTime.now();

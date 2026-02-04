@@ -3,7 +3,7 @@ package com.arunsoft.democamela.routes;
 import org.apache.camel.builder.RouteBuilder;
 import org.springframework.stereotype.Component;
 
-@Component
+//@Component
 public class RestAPIConsumerRouter   extends RouteBuilder {
 
     @Override
